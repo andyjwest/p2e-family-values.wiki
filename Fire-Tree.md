@@ -1,0 +1,1 @@
+A large tree stands on top of a lonely hill. Flames consume the bark of the tree while the tree continues to grow back. The tree is protected by a group of fire Mitfits.
